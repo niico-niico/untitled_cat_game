@@ -3,7 +3,7 @@ using System;
 
 public partial class PhCatPcMove : CharacterBody2D
 {
-	public const float Speed = 500.0f;
+	public const float Speed = 900.0f;
 	public const float JumpVelocity = -500.0f;
 
 	public override void _PhysicsProcess(double delta)
