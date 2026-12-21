@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://ckp6cjajnlnbv"]
+
+[ext_resource type="Texture2D" uid="uid://dumylxc3ee2ri" path="res://ph_cat_pc.png" id="1_cbxxb"]
+[ext_resource type="Script" uid="uid://qa2ydk3gesla" path="res://PhCatPcMove.cs" id="1_mo5sn"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mo5sn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_cbxxb")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_1oo2l"]
+
+[node name="ph_cat_pc" type="CharacterBody2D" unique_id=1525753233]
+script = ExtResource("1_mo5sn")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=698055123]
+position = Vector2(0.99999994, -33)
+scale = Vector2(0.55333334, 0.52666664)
+sprite_frames = SubResource("SpriteFrames_mo5sn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=862819448]
+position = Vector2(0, -15)
+shape = SubResource("CapsuleShape2D_1oo2l")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=359460394]

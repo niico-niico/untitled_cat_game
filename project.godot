@@ -11,13 +11,18 @@ config_version=5
 [application]
 
 config/name="untitled_cat_game"
-config/features=PackedStringArray("4.8", "Forward Plus")
+run/main_scene="uid://was7bhv8r1tm"
+config/features=PackedStringArray("4.8", "C#", "Forward Plus")
 config/icon="res://icon.svg"
 
 [display]
 
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+
+[dotnet]
+
+project/assembly_name="untitled_cat_game"
 
 [gui]
 

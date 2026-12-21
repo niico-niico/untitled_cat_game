@@ -1,3 +1,45 @@
 [gd_scene format=3 uid="uid://was7bhv8r1tm"]
 
+[ext_resource type="PackedScene" uid="uid://ckp6cjajnlnbv" path="res://ph_cat_pc.tscn" id="1_f3sb7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fj7yv"]
+size = Vector2(1692, 185)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gv5m4"]
+size = Vector2(153, 876)
+
 [node name="World" type="Node2D" unique_id=18512611]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1280732622]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=934689053]
+position = Vector2(463, 92)
+shape = SubResource("RectangleShape2D_fj7yv")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=1242218096]
+position = Vector2(-459.5, -251)
+shape = SubResource("RectangleShape2D_gv5m4")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=842753183]
+position = Vector2(1384, -255)
+shape = SubResource("RectangleShape2D_gv5m4")
+
+[node name="ph_cat_pc" parent="." unique_id=1525753233 instance=ExtResource("1_f3sb7")]
+position = Vector2(-3, -77)
+
+[node name="Panel" type="Panel" parent="." unique_id=897512]
+offset_left = -533.0
+offset_right = 1303.0
+offset_bottom = 82.0
+
+[node name="Panel2" type="Panel" parent="." unique_id=1911786953]
+offset_left = -536.0
+offset_top = -623.0
+offset_right = -383.0
+offset_bottom = 189.0
+
+[node name="Panel3" type="Panel" parent="." unique_id=6808715]
+offset_left = 1306.0
+offset_top = -623.0
+offset_right = 1459.0
+offset_bottom = 189.0
