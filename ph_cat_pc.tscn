@@ -26,7 +26,7 @@ position = Vector2(0.99999994, -33)
 scale = Vector2(0.55333334, 0.52666664)
 sprite_frames = SubResource("SpriteFrames_mo5sn")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=862819448]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=862819448 groups=["climbable"]]
 position = Vector2(0, -29)
 shape = SubResource("CapsuleShape2D_1oo2l")
 
